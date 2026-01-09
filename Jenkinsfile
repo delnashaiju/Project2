@@ -10,7 +10,7 @@ pipeline {
 
         stage('Build Docker Image') {
             steps {
-                dir('vite2') {
+                dir('project4') {
                     bat 'docker build --no-cache -t vite-app .'
                 }
             }
@@ -20,7 +20,7 @@ pipeline {
             steps {
                 bat '''
                 docker rm -f vite-container || exit 0
-                docker run -d -p 5173:5173 --name vite-container vite-app
+                docker run -d -p 8081:80 --name vite-container vite-app
                 '''
             }
         }
