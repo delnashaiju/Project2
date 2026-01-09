@@ -5,7 +5,7 @@ function App() {
     <div className="app">
       {/* Navbar */}
       <header className="navbar">
-        <h1 className="logo">NovaTech</h1>
+        <h1 className="logo">DelTech</h1>
         <nav>
           <a href="#home">Home</a>
           <a href="#services">Services</a>
